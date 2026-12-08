@@ -1,0 +1,16 @@
+
+name = "hatch-media-worker"
+main = "./worker.js"
+compatibility_date = "2026-12-08"
+workers_dev = true
+
+[vars]
+FIREBASE_PROJECT_ID = "rare-lambda-l7cdj"
+
+[[r2_buckets]]
+binding = "HATCH_MEDIA_PUBLIC"
+bucket_name = "hatch-media-public"
+
+[[r2_buckets]]
+binding = "HATCH_MEDIA_PRIVATE"
+bucket_name = "hatch-media-private"
